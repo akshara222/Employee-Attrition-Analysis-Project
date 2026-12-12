@@ -1,0 +1,1 @@
+Create `employee_attrition_eda.ipynb` in VS Code/Jupyter. Suggested sections: load dataset, inspect shape and dtypes, missing values, duplicates, attrition distribution, department rates, tenure groups, salary bands, gender comparison, charts, and validation against SQL.
